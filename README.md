@@ -26,6 +26,14 @@ make demo
 - **[Training and Inference Systems](https://github.com/supratik-sarkar/training-inference-systems)**: trains a small language model on several processes. 20 of 20 killed runs ended with the same weights, to the last bit.
 - **[Multimodal Context Systems](https://github.com/supratik-sarkar/multimodal-context-systems)**: searches by words, meaning, pictures and links, and measures what each one adds. Together they put the right page first for 85% of the questions. Words alone reach 28%.
 
+## Next to standard tools
+
+| Project | Compared with | Result |
+|---|---|---|
+| Agent runtime | LangGraph | [A draw on correctness](https://github.com/supratik-sarkar/agentic-ai-systems#compared-with-langgraph) with its safest mode: all 35 killed runs finished in both |
+| Training and cache | PyTorch, Transformers | [The same scores and text](https://github.com/supratik-sarkar/training-inference-systems#compared-with-pytorch-and-transformers). PyTorch adds up large tensors faster |
+| Search | bm25s, on the public SciFact questions | [bm25s beats my word search](https://github.com/supratik-sarkar/multimodal-context-systems#compared-with-common-tools), 0.686 to 0.668 |
+
 ## Skills, with the proof
 
 | Skill | Code | Test or result |
